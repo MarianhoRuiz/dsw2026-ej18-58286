@@ -12,3 +12,5 @@
 
  
 Resultado: Debe visualizar el formulario de registro con las validaciones en cada campo.
+
+Ruiz Coronel Mariano - 58286 - 3K4
